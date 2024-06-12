@@ -1,0 +1,1 @@
+Within Terminal Reality Ghostbusters The Video Game/Remaster all data is stored inside the POD files. A detail description of every file format can be found in the Formats tab
