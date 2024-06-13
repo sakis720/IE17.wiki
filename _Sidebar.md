@@ -2,4 +2,4 @@
 
  * [[Home]]
  * [[File Formats]]
-   * [[BST|MAPBST]]
+   * [[BST|BST Map Format]]
