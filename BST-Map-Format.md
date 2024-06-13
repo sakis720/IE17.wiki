@@ -4,7 +4,7 @@ These formats contain the geometry of a level
 
 ## Header Structure
 
-<pre>
+```c
 4 bytes (uint32) - version // 127
 4 bytes (uint32) - texture version // 7
 4 bytes (uint32) - material version // 414
@@ -15,4 +15,4 @@ These formats contain the geometry of a level
 4 bytes (uint32) - event version // 1
 4 bytes (uint32) - light properties version // 41
 16 bytes - hash value
-<pre>
+```
