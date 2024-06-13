@@ -2,4 +2,4 @@
 
  * [[Home]]
  * [[File Formats]]
-   * [[LVL|LEVEL]]
+   * [[BST|MAPBST]]
